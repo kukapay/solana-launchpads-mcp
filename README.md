@@ -6,6 +6,10 @@ An MCP server that tracks daily activity and graduate metrics across multiple So
 ![Python Version](https://img.shields.io/badge/python-3.10%2B-blue)
 ![Status](https://img.shields.io/badge/status-active-brightgreen.svg)
 
+<a href="https://glama.ai/mcp/servers/@kukapay/solana-launchpads-mcp">
+  <img width="380" height="200" src="https://glama.ai/mcp/servers/@kukapay/solana-launchpads-mcp/badge" alt="solana-launchpads-mcp MCP server" />
+</a>
+
 ## Features
 
 - **MCP Tools**: Four tools to retrieve daily metrics:
@@ -106,7 +110,7 @@ How many projects successfully graduated from Solana memecoin launchpads daily o
 
 **Prompt**: 
 ```
-What’s the success rate of projects on Solana memecoin launchpads for the past 5 days?
+What's the success rate of projects on Solana memecoin launchpads for the past 5 days?
 ```
 
 **Output**:
@@ -138,4 +142,3 @@ Tell me how many wallets were active on Solana memecoin launchpads each day for 
 ## License
 
 This project is licensed under the MIT License. See the [LICENSE](LICENSE) file for details.
-
